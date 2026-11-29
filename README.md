@@ -5,6 +5,19 @@
 *Tech Stack:* Python (Pandas, NumPy, Statsmodels, Scikit-Learn, ARCH, Prophet, Matplotlib, Seaborn), SQL (Dune Analytics), DefiLlama
 
 ---
+## Key Visualizations & Analytical Highlights
+
+| 1. Aerodrome 7-Day Volume Forecast (16.97% MAPE) | 2. Multi-Week Bull & Bear Regimes (Markov Switching) |
+| :---: | :---: |
+| ![Aerodrome Volume Forecast](01_aero_sarimax_volume_forecast.png) | ![Markov Market Regimes](02_aero_markov_market_regimes.png) |
+
+| 3. Price Leads TVL by 1 Day (Granger p = 0.0001) | 4. Arbitrum Whale Concentration (Gini = 0.9951) |
+| :---: | :---: |
+| ![Price vs TVL Correlation](03_aero_price_tvl_granger_correlation.png) | ![Arbitrum Whale Concentration](04_arbitrum_whale_concentration.png) |
+
+| 5. Aerodrome Cohort Retention (739K Wallets) | 6. Arbitrum Stablecoin Net Flows (82.46% USDC) |
+| :---: | :---: |
+| ![Aerodrome Cohort Retention](05_aero_cohort_retention.png) | ![Arbitrum Stablecoin Flows](06_arbitrum_usdc_usdt_flows.png) |
 
 ## Featured Research & Notebooks
 
