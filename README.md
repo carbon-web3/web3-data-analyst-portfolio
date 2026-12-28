@@ -5,6 +5,11 @@
 *Tech Stack:* Python (Pandas, NumPy, Statsmodels, Scikit-Learn, ARCH, Prophet, Matplotlib, Seaborn), SQL (Dune Analytics), DefiLlama
 
 ---
+
+## Live Cloud BI Dashboards & Data Warehouses
+
+- *[Ethereum Stablecoin Liquidity Monitor (USDC vs. USDT — 90D)](https://datastudio.google.com/reporting/7f62bd0a-2a78-4d0d-9d05-b44adf1f7b43) — Live interactive **Google Looker Studio* dashboard powered by a custom *Google BigQuery* SQL pipeline scanning 116.8M+ Ethereum token transfers ($4.93T gross volume across 29.6M active wallets).
+  
 ## Key Visualizations & Analytical Highlights
 
 | 1. Aerodrome 7-Day Volume Forecast (16.97% MAPE) | 2. Multi-Week Bull & Bear Regimes (Markov Switching) |
