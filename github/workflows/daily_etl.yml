@@ -1,0 +1,35 @@
+name: Daily DeFi TVL Snapshot ETL
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # Runs automatically every day at 00:00 UTC
+  workflow_dispatch:    # Lets you trigger a test run manually with 1 click
+
+permissions:
+  contents: write
+
+jobs:
+  run-etl:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install pandas requests
+
+      - name: Run DefiLlama ETL script
+        run: python etl_daily_snapshot.py
+
+      - name: Commit updated CSV snapshot
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/daily_defi_tvl_snapshot.csv
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore: update daily DeFi TVL snapshot"
+          git push
