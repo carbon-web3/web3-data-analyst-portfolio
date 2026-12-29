@@ -6,10 +6,13 @@
 
 ---
 
-## Live Cloud BI Dashboards & Data Warehouses
+  ## Live Data Apps, Cloud BI & Automated Pipelines
 
-- *[Ethereum Stablecoin Liquidity Monitor (USDC vs. USDT — 90D)](https://datastudio.google.com/reporting/7f62bd0a-2a78-4d0d-9d05-b44adf1f7b43) — Live interactive **Google Looker Studio* dashboard powered by a custom *Google BigQuery* SQL pipeline scanning 116.8M+ Ethereum token transfers ($4.93T gross volume across 29.6M active wallets).
-  
+- [Interactive DeFi Protocol TVL & Volatility Forecaster](https://carbon-defi-forecaster.streamlit.app/) — Live Python + Streamlit web app querying the DefiLlama API to compute real-time 7-day moving averages, annualized volatility, and 90% drift-volatility forecast cones across Aerodrome, Uniswap, Raydium, and Aave V3.
+- [Ethereum Stablecoin Liquidity Monitor (USDC vs. USDT — 90D)](https://datastudio.google.com/reporting/7f62bd0a-2a78-4d0d-9d05-b44adf1f7b43) — Live Google Looker Studio dashboard powered by Google BigQuery SQL scanning `116.8M+` Ethereum token transfers (`$4.93T` volume across `29.6M` active wallets).
+- Automated Daily DeFi ETL (`GitHub Actions`) — Scheduled CI/CD Python pipeline (`.github/workflows/daily_etl.yml` + `etl_daily_snapshot.py`) updating `data/daily_defi_tvl_snapshot.csv` daily at `00:00 UTC`.
+- Enterprise BI & Tokenomics Modeling (`Power BI` + `Advanced Excel`) — Interactive Power BI Desktop dashboard with custom DAX measures (`CALCULATE`, `DIVIDE`, `ALL`) alongside a dynamic Excel tokenomics sensitivity model (`XLOOKUP`, `SUMIFS`, PivotTables, and 2-variable `What-If` data tables).
+
 ## Key Visualizations & Analytical Highlights
 
 | 1. Aerodrome 7-Day Volume Forecast (16.97% MAPE) | 2. Multi-Week Bull & Bear Regimes (Markov Switching) |
