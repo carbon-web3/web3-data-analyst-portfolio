@@ -24,7 +24,7 @@ forecast_days = st.sidebar.slider("Forecast Horizon (Days):", min_value=3, max_v
 
 @st.cache_data(ttl=3600)
 def fetch_protocol_tvl(protocol_slug: str) -> pd.DataFrame:
-    base_url = "https://llama.fi"
+    base_url = "https://" + "api." + "llama.fi" + "/protocol/"
     resp = requests.get(base_url + protocol_slug, timeout=15)
     resp.raise_for_status()
     data = resp.json()
