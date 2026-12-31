@@ -1,6 +1,6 @@
 # Pendle Finance (Ethereum): 180-Day Econometric Forecasting, GJR-GARCH Risk & On-Chain Cohort Study
 
-- **Live Interactive BI Dashboard:** [Pendle Finance (Ethereum): 180-Day On-Chain & Liquidity Monitor (Looker Studio)][(https://datastudio.google.com/reporting/d8c1b32a-9964-4178-862a-b62b0ae278bb])
+- **Live Interactive BI Dashboard:** [Pendle Finance (Ethereum): 180-Day On-Chain & Liquidity Monitor (Looker Studio)](https://datastudio.google.com/reporting/d8c1b32a-9964-4178-862a-b62b0ae278bb)
 - **Data Sources:** Google BigQuery (`bigquery-public-data.crypto_ethereum.token_transfers`) & DefiLlama REST APIs (`Jul 2, 2026 – Dec 28, 2026`)
 - **Methodology:** `Log-SARIMAX(1,1,1)(1,0,1)[7]`, `GJR-GARCH(1,1,1)` Asymmetric Volatility & `95% VaR`, Recursive Kalman Filter Dynamic Beta (`β_t`), 2-State Markov Regime Switching, Pairwise Granger Causality, Lorenz/Gini Concentration & Cohort Retention
 
