@@ -6,8 +6,9 @@
 
 ---
 
-  ## Live Data Apps, Cloud BI & Automated Pipelines
+ ## Featured Live Dashboards & Flagship Studies
 
+- [Pendle Finance (Ethereum): 180D Econometric Forecasting, GJR-GARCH Risk & Cohort Retention](pendle-econometric-analysis/README.md) | [Live Looker Studio Dashboard](https://datastudio.google.com/reporting/d8c1b32a-9964-4178-862a-b62b0ae278bb): Full-stack BigQuery + DefiLlama API study featuring `Log-SARIMAX` (7.41% MAPE), `GJR-GARCH(1,1,1)` VaR, Kalman Dynamic Beta, Markov Regime Switching, Granger Causality, and 11 DeFiLlama-styled `300 DPI` charts.
 - [Interactive DeFi Protocol TVL & Volatility Forecaster](https://carbon-defi-forecaster.streamlit.app/) — Live Python + Streamlit web app querying the DefiLlama API to compute real-time 7-day moving averages, annualized volatility, and 90% drift-volatility forecast cones across Aerodrome, Uniswap, Raydium, and Aave V3.
 - [Ethereum Stablecoin Liquidity Monitor (USDC vs. USDT — 90D)](https://datastudio.google.com/reporting/7f62bd0a-2a78-4d0d-9d05-b44adf1f7b43) — Live Google Looker Studio dashboard powered by Google BigQuery SQL scanning `116.8M+` Ethereum token transfers (`$4.93T` volume across `29.6M` active wallets).
 - Automated Daily DeFi ETL (`GitHub Actions`) — Scheduled CI/CD Python pipeline (`.github/workflows/daily_etl.yml` + `etl_daily_snapshot.py`) updating `data/daily_defi_tvl_snapshot.csv` daily at `00:00 UTC`.
